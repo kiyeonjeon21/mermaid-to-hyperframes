@@ -10,41 +10,41 @@ Each demo shows the source diagram next to the rendered motion graphic.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="./docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="100%">
+    <td width="50%" align="center" valign="top">
+      <img src="./docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
       <br />
       <strong>Large system</strong><br />
       <sub>A dense workflow diagram fit to the output canvas.</sub>
     </td>
-    <td width="50%" valign="top">
-      <video src="https://github.com/user-attachments/assets/790355c5-ce32-49a4-a7db-78770f83f960" controls muted width="100%"></video>
+    <td width="50%" align="center" valign="top">
+      <video src="https://github.com/user-attachments/assets/790355c5-ce32-49a4-a7db-78770f83f960" controls muted width="72%"></video>
       <br />
       <strong>Motion render</strong><br />
       <sub>Stable reveal animation with optional camera movement.</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="./docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="100%">
+    <td width="50%" align="center" valign="top">
+      <img src="./docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
       <br />
       <strong>Fan-out and joins</strong><br />
       <sub>Multiple branches and merge points converted from Mermaid syntax.</sub>
     </td>
-    <td width="50%" valign="top">
-      <video src="https://github.com/user-attachments/assets/f7c56d56-fee2-4f49-bd22-6d8140ecf345" controls muted width="100%"></video>
+    <td width="50%" align="center" valign="top">
+      <video src="https://github.com/user-attachments/assets/f7c56d56-fee2-4f49-bd22-6d8140ecf345" controls muted width="80%"></video>
       <br />
       <strong>Motion render</strong><br />
       <sub>Branch-by-branch reveal order derived from the flowchart structure.</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="./docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
       <br />
       <strong>Edge operators</strong><br />
       <sub>Dotted, thick, labeled, and chained edges handled in one diagram.</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
       <video src="https://github.com/user-attachments/assets/1b3d0ca1-fe12-4e11-8a49-963771754881" controls muted width="100%"></video>
       <br />
       <strong>Motion render</strong><br />
