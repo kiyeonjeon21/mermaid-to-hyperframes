@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "preset": "cinematic-light",
+  "resolution": "fit",
+  "duration": 19.3,
+  "captions": false,
+  "kenBurns": false,
+  "stage": {
+    "width": 966,
+    "height": 2148
+  },
+  "scene": {
+    "viewBox": {
+      "x": 0,
+      "y": 0,
+      "width": 795.42578125,
+      "height": 1769.671875
+    },
+    "nodeCount": 19,
+    "edgeCount": 23
+  },
+  "steps": [
+    {
+      "kind": "node",
+      "id": "A",
+      "selector": "#my-svg-flowchart-A-0",
+      "label": "Mermaid source",
+      "caption": "Mermaid source",
+      "at": 0.4,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-A-0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_A_B_0",
+      "selector": "#my-svg-L_A_B_0",
+      "label": "",
+      "caption": "Mermaid source -> Validate",
+      "at": 0.74,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_A_B_0"
+    },
+    {
+      "kind": "node",
+      "id": "B",
+      "selector": "#my-svg-flowchart-B-1",
+      "label": "Validate",
+      "caption": "Validate",
+      "at": 1.22,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-B-1"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0",
+      "selector": "#my-svg-L_B_C_0",
+      "label": "",
+      "caption": "Validate -> Render SVG",
+      "at": 1.56,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "node",
+      "id": "C",
+      "selector": "#my-svg-flowchart-C-3",
+      "label": "Render SVG",
+      "caption": "Render SVG",
+      "at": 2.04,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-C-3"
+    },
+    {
+      "kind": "edge",
+      "id": "L_C_D_0",
+      "selector": "#my-svg-L_C_D_0",
+      "label": "",
+      "caption": "Render SVG -> Extract scene",
+      "at": 2.38,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_C_D_0"
+    },
+    {
+      "kind": "node",
+      "id": "D",
+      "selector": "#my-svg-flowchart-D-5",
+      "label": "Extract scene",
+      "caption": "Extract scene",
+      "at": 2.86,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-D-5"
+    },
+    {
+      "kind": "edge",
+      "id": "L_D_E_0",
+      "selector": "#my-svg-L_D_E_0",
+      "label": "",
+      "caption": "Extract scene -> Build graph",
+      "at": 3.1999999999999997,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_D_E_0"
+    },
+    {
+      "kind": "node",
+      "id": "E",
+      "selector": "#my-svg-flowchart-E-7",
+      "label": "Build graph",
+      "caption": "Build graph",
+      "at": 3.6799999999999997,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-E-7"
+    },
+    {
+      "kind": "edge",
+      "id": "L_E_F_0",
+      "selector": "#my-svg-L_E_F_0",
+      "label": "",
+      "caption": "Build graph -> Branch count",
+      "at": 4.02,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_E_F_0"
+    },
+    {
+      "kind": "node",
+      "id": "F",
+      "selector": "#my-svg-flowchart-F-9",
+      "label": "Branch count",
+      "caption": "Branch count",
+      "at": 4.5,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-F-9"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_G_0",
+      "selector": "#my-svg-L_F_G_0",
+      "label": "small",
+      "caption": "Branch count -> small -> Detailed pacing",
+      "at": 4.84,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_F_G_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_G_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_F_G_0\"]",
+      "label": "small",
+      "caption": "Branch count -> small -> Detailed pacing",
+      "at": 5.140000000000001,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_F_G_0"
+    },
+    {
+      "kind": "node",
+      "id": "G",
+      "selector": "#my-svg-flowchart-G-11",
+      "label": "Detailed pacing",
+      "caption": "Detailed pacing",
+      "at": 5.32,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-G-11"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_H_0",
+      "selector": "#my-svg-L_F_H_0",
+      "label": "large",
+      "caption": "Branch count -> large -> Compressed pacing",
+      "at": 5.66,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_F_H_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_H_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_F_H_0\"]",
+      "label": "large",
+      "caption": "Branch count -> large -> Compressed pacing",
+      "at": 5.960000000000001,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_F_H_0"
+    },
+    {
+      "kind": "node",
+      "id": "H",
+      "selector": "#my-svg-flowchart-H-13",
+      "label": "Compressed pacing",
+      "caption": "Compressed pacing",
+      "at": 6.140000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-H-13"
+    },
+    {
+      "kind": "edge",
+      "id": "L_G_I_0",
+      "selector": "#my-svg-L_G_I_0",
+      "label": "",
+      "caption": "Detailed pacing -> Generate HTML",
+      "at": 6.48,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_G_I_0"
+    },
+    {
+      "kind": "node",
+      "id": "I",
+      "selector": "#my-svg-flowchart-I-15",
+      "label": "Generate HTML",
+      "caption": "Generate HTML",
+      "at": 6.960000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-I-15"
+    },
+    {
+      "kind": "edge",
+      "id": "L_H_I_0",
+      "selector": "#my-svg-L_H_I_0",
+      "label": "",
+      "caption": "Compressed pacing -> Generate HTML",
+      "at": 7.300000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_H_I_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_I_J_0",
+      "selector": "#my-svg-L_I_J_0",
+      "label": "",
+      "caption": "Generate HTML -> Hyperframes lint",
+      "at": 7.780000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_I_J_0"
+    },
+    {
+      "kind": "node",
+      "id": "J",
+      "selector": "#my-svg-flowchart-J-19",
+      "label": "Hyperframes lint",
+      "caption": "Hyperframes lint",
+      "at": 8.260000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-J-19"
+    },
+    {
+      "kind": "edge",
+      "id": "L_J_K_0",
+      "selector": "#my-svg-L_J_K_0",
+      "label": "",
+      "caption": "Hyperframes lint -> Lint clean?",
+      "at": 8.600000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_J_K_0"
+    },
+    {
+      "kind": "node",
+      "id": "K",
+      "selector": "#my-svg-flowchart-K-21",
+      "label": "Lint clean?",
+      "caption": "Lint clean?",
+      "at": 9.080000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-K-21"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_L_0",
+      "selector": "#my-svg-L_K_L_0",
+      "label": "yes",
+      "caption": "Lint clean? -> yes -> Snapshot",
+      "at": 9.420000000000002,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_K_L_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_L_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_K_L_0\"]",
+      "label": "yes",
+      "caption": "Lint clean? -> yes -> Snapshot",
+      "at": 9.720000000000002,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_K_L_0"
+    },
+    {
+      "kind": "node",
+      "id": "L",
+      "selector": "#my-svg-flowchart-L-23",
+      "label": "Snapshot",
+      "caption": "Snapshot",
+      "at": 9.900000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-L-23"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_M_0",
+      "selector": "#my-svg-L_K_M_0",
+      "label": "warning",
+      "caption": "Lint clean? -> warning -> Review warnings",
+      "at": 10.240000000000002,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_K_M_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_M_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_K_M_0\"]",
+      "label": "warning",
+      "caption": "Lint clean? -> warning -> Review warnings",
+      "at": 10.540000000000003,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_K_M_0"
+    },
+    {
+      "kind": "node",
+      "id": "M",
+      "selector": "#my-svg-flowchart-M-25",
+      "label": "Review warnings",
+      "caption": "Review warnings",
+      "at": 10.720000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-M-25"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_N_0",
+      "selector": "#my-svg-L_K_N_0",
+      "label": "error",
+      "caption": "Lint clean? -> error -> Fail build",
+      "at": 11.060000000000002,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_K_N_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_K_N_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_K_N_0\"]",
+      "label": "error",
+      "caption": "Lint clean? -> error -> Fail build",
+      "at": 11.360000000000003,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_K_N_0"
+    },
+    {
+      "kind": "node",
+      "id": "N",
+      "selector": "#my-svg-flowchart-N-27",
+      "label": "Fail build",
+      "caption": "Fail build",
+      "at": 11.540000000000003,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-N-27"
+    },
+    {
+      "kind": "edge",
+      "id": "L_L_O_0",
+      "selector": "#my-svg-L_L_O_0",
+      "label": "",
+      "caption": "Snapshot -> Render MP4",
+      "at": 11.880000000000003,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_L_O_0"
+    },
+    {
+      "kind": "node",
+      "id": "O",
+      "selector": "#my-svg-flowchart-O-29",
+      "label": "Render MP4",
+      "caption": "Render MP4",
+      "at": 12.360000000000003,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-O-29"
+    },
+    {
+      "kind": "edge",
+      "id": "L_M_P_0",
+      "selector": "#my-svg-L_M_P_0",
+      "label": "",
+      "caption": "Review warnings -> Patch generator",
+      "at": 12.700000000000003,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_M_P_0"
+    },
+    {
+      "kind": "node",
+      "id": "P",
+      "selector": "#my-svg-flowchart-P-31",
+      "label": "Patch generator",
+      "caption": "Patch generator",
+      "at": 13.180000000000003,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-P-31"
+    },
+    {
+      "kind": "edge",
+      "id": "L_N_P_0",
+      "selector": "#my-svg-L_N_P_0",
+      "label": "",
+      "caption": "Fail build -> Patch generator",
+      "at": 13.520000000000003,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_N_P_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_P_I_0",
+      "selector": "#my-svg-L_P_I_0",
+      "label": "",
+      "caption": "Patch generator -> Generate HTML",
+      "at": 14.000000000000004,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_P_I_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_O_Q_0",
+      "selector": "#my-svg-L_O_Q_0",
+      "label": "",
+      "caption": "Render MP4 -> Publish artifact",
+      "at": 14.480000000000004,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_O_Q_0"
+    },
+    {
+      "kind": "node",
+      "id": "Q",
+      "selector": "#my-svg-flowchart-Q-37",
+      "label": "Publish artifact",
+      "caption": "Publish artifact",
+      "at": 14.960000000000004,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-Q-37"
+    },
+    {
+      "kind": "edge",
+      "id": "L_O_R_0",
+      "selector": "#my-svg-L_O_R_0",
+      "label": "",
+      "caption": "Render MP4 -> Open preview",
+      "at": 15.300000000000004,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_O_R_0"
+    },
+    {
+      "kind": "node",
+      "id": "R",
+      "selector": "#my-svg-flowchart-R-39",
+      "label": "Open preview",
+      "caption": "Open preview",
+      "at": 15.780000000000005,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-R-39"
+    },
+    {
+      "kind": "edge",
+      "id": "L_R_S_0",
+      "selector": "#my-svg-L_R_S_0",
+      "label": "",
+      "caption": "Open preview -> Human review",
+      "at": 16.120000000000005,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_R_S_0"
+    },
+    {
+      "kind": "node",
+      "id": "S",
+      "selector": "#my-svg-flowchart-S-41",
+      "label": "Human review",
+      "caption": "Human review",
+      "at": 16.600000000000005,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-S-41"
+    },
+    {
+      "kind": "edge",
+      "id": "L_S_Q_0",
+      "selector": "#my-svg-L_S_Q_0",
+      "label": "approve",
+      "caption": "Human review -> approve -> Publish artifact",
+      "at": 16.940000000000005,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_S_Q_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_S_Q_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_S_Q_0\"]",
+      "label": "approve",
+      "caption": "Human review -> approve -> Publish artifact",
+      "at": 17.240000000000006,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_S_Q_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_S_P_0",
+      "selector": "#my-svg-L_S_P_0",
+      "label": "revise",
+      "caption": "Human review -> revise -> Patch generator",
+      "at": 17.420000000000005,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_S_P_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_S_P_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_S_P_0\"]",
+      "label": "revise",
+      "caption": "Human review -> revise -> Patch generator",
+      "at": 17.720000000000006,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_S_P_0"
+    }
+  ]
+}

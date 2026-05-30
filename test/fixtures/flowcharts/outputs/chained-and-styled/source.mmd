@@ -1,0 +1,13 @@
+flowchart TD
+  A([Start]) --> B{{Choose mode}} --> C[/Render SVG/]
+  C -->|extract| D[(Scene IR)]
+  D -.->|fallback| E[SVG order]
+  D ==> F[Semantic order]
+  E --> G{Good enough?}
+  F --> G
+  G -- yes --> H([Ship])
+  G -- no --> I[Improve parser]
+  I --> B
+
+  classDef hot fill:#fff7ed,stroke:#f97316,stroke-width:2px
+  class D,F hot

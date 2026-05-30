@@ -1,0 +1,6 @@
+flowchart TD
+  A[User drops .mmd] --> B{Parse valid?}
+  B -- yes --> C[Render Mermaid SVG]
+  B -->|no| E[Show syntax error]
+  C --> D[Generate Hyperframes motion]
+  D --> F[Preview / render MP4]

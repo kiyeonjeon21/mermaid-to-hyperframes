@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Client
+    A[Upload .mmd] --> B[Normalize source]
+    B --> C{Flowchart?}
+  end
+
+  subgraph Converter
+    C -- yes --> D[Render Mermaid SVG]
+    D --> E[Extract nodes and edges]
+    E --> F[Build motion plan]
+  end
+
+  subgraph Output
+    F --> G[Write Hyperframes HTML]
+    G --> H[Preview]
+    G --> I[Render MP4]
+  end
+
+  C -- no --> X[Show unsupported type]
+  I --> J[Share video]
+  H --> J

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "preset": "cinematic-light",
+  "resolution": "fit",
+  "duration": 6.24,
+  "captions": false,
+  "kenBurns": false,
+  "stage": {
+    "width": 1282,
+    "height": 1616
+  },
+  "scene": {
+    "viewBox": {
+      "x": 0,
+      "y": 0,
+      "width": 493.6328125,
+      "height": 622.046875
+    },
+    "nodeCount": 6,
+    "edgeCount": 5
+  },
+  "steps": [
+    {
+      "kind": "node",
+      "id": "A",
+      "selector": "#my-svg-flowchart-A-0",
+      "label": "User drops .mmd",
+      "caption": "User drops .mmd",
+      "at": 0.4,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-A-0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_A_B_0",
+      "selector": "#my-svg-L_A_B_0",
+      "label": "",
+      "caption": "User drops .mmd -> Parse valid?",
+      "at": 0.74,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_A_B_0"
+    },
+    {
+      "kind": "node",
+      "id": "B",
+      "selector": "#my-svg-flowchart-B-1",
+      "label": "Parse valid?",
+      "caption": "Parse valid?",
+      "at": 1.22,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-B-1"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0",
+      "selector": "#my-svg-L_B_C_0",
+      "label": "yes",
+      "caption": "Parse valid? -> yes -> Render Mermaid SVG",
+      "at": 1.56,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_B_C_0\"]",
+      "label": "yes",
+      "caption": "Parse valid? -> yes -> Render Mermaid SVG",
+      "at": 1.86,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "node",
+      "id": "C",
+      "selector": "#my-svg-flowchart-C-3",
+      "label": "Render Mermaid SVG",
+      "caption": "Render Mermaid SVG",
+      "at": 2.04,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-C-3"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_E_0",
+      "selector": "#my-svg-L_B_E_0",
+      "label": "no",
+      "caption": "Parse valid? -> no -> Show syntax error",
+      "at": 2.38,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_E_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_E_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_B_E_0\"]",
+      "label": "no",
+      "caption": "Parse valid? -> no -> Show syntax error",
+      "at": 2.6799999999999997,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_B_E_0"
+    },
+    {
+      "kind": "node",
+      "id": "E",
+      "selector": "#my-svg-flowchart-E-5",
+      "label": "Show syntax error",
+      "caption": "Show syntax error",
+      "at": 2.86,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-E-5"
+    },
+    {
+      "kind": "edge",
+      "id": "L_C_D_0",
+      "selector": "#my-svg-L_C_D_0",
+      "label": "",
+      "caption": "Render Mermaid SVG -> Generate Hyperframes motion",
+      "at": 3.1999999999999997,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_C_D_0"
+    },
+    {
+      "kind": "node",
+      "id": "D",
+      "selector": "#my-svg-flowchart-D-7",
+      "label": "Generate Hyperframes motion",
+      "caption": "Generate Hyperframes motion",
+      "at": 3.6799999999999997,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-D-7"
+    },
+    {
+      "kind": "edge",
+      "id": "L_D_F_0",
+      "selector": "#my-svg-L_D_F_0",
+      "label": "",
+      "caption": "Generate Hyperframes motion -> Preview / render MP4",
+      "at": 4.02,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_D_F_0"
+    },
+    {
+      "kind": "node",
+      "id": "F",
+      "selector": "#my-svg-flowchart-F-9",
+      "label": "Preview / render MP4",
+      "caption": "Preview / render MP4",
+      "at": 4.5,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-F-9"
+    }
+  ]
+}

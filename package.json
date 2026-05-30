@@ -1,0 +1,30 @@
+{
+  "name": "mermaid-to-hyperframes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mmd2hyperframes": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "test": "node --test --import tsx test/*.test.ts",
+    "test:fixtures": "tsx scripts/verify-fixtures.ts",
+    "fixtures:previews": "tsx scripts/generate-fixture-previews.ts",
+    "check:fixtures": "npm run build && npm run test:fixtures",
+    "check": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "11.15.0",
+    "linkedom": "^0.18.12"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
