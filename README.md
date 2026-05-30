@@ -24,11 +24,11 @@ Each demo shows the source diagram next to the rendered motion graphic.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
+      <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4" controls muted width="72%"></video><br />
-      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4"><sub>Open MP4</sub></a>
+      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4" controls muted width="72%"></video><br />
+      <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
   <tr>
@@ -43,11 +43,11 @@ Each demo shows the source diagram next to the rendered motion graphic.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
+      <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4" controls muted width="80%"></video><br />
-      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4"><sub>Open MP4</sub></a>
+      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4" controls muted width="80%"></video><br />
+      <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
   <tr>
@@ -62,11 +62,11 @@ Each demo shows the source diagram next to the rendered motion graphic.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
+      <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4" controls muted width="100%"></video><br />
-      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4"><sub>Open MP4</sub></a>
+      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4" controls muted width="100%"></video><br />
+      <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
 </table>
