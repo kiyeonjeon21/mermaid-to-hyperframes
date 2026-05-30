@@ -133,15 +133,17 @@ npm run fixtures:previews
 
 ## Release
 
-First publish:
+First publish with a granular npm token that has bypass 2FA enabled:
 
 ```bash
-npm login
-npm whoami
-npm run release:check
-npm publish
+export NPM_TOKEN="npm_xxx"
+tmp_npmrc="$(mktemp)"
+printf '//registry.npmjs.org/:_authToken=${NPM_TOKEN}\n' > "$tmp_npmrc"
+NPM_CONFIG_USERCONFIG="$tmp_npmrc" npm publish
+rm "$tmp_npmrc"
+unset NPM_TOKEN
 ```
 
-For later releases, bump the version with `npm version patch`, `npm version minor`, or `npm version major`, then push the commit and tag before publishing.
+For CI releases, add the same token as a GitHub Actions secret named `NPM_TOKEN`, then run the `Release` workflow manually or push a version tag created by `npm version patch`, `npm version minor`, or `npm version major`.
 
 See [`docs/RELEASE.md`](docs/RELEASE.md) for version and publish flow.
