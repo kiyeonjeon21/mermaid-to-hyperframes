@@ -73,20 +73,27 @@ Each demo shows the source diagram next to the rendered motion graphic.
 
 ## Quick Start
 
-Run directly with `npx`:
+Create `./motion` and render `./motion/output.mp4` in one command:
 
 ```bash
 npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --render
 ```
 
-Preview the generated project:
+Preview without rendering an MP4:
+
+```bash
+npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --open
+```
+
+Work with an already generated project:
 
 ```bash
 cd ./motion
 npx hyperframes preview
+npx hyperframes render --output output.mp4
 ```
 
-Local development:
+Local development from this repository:
 
 ```bash
 npm install
@@ -94,7 +101,7 @@ npm run build
 node dist/cli.js ./diagram.mmd --out ./motion --open
 ```
 
-The generated project contains `index.html`, the original `source.mmd`, `motion-plan.json`, and commands for Hyperframes preview/render.
+The generated project contains `index.html`, the original `source.mmd`, `motion-plan.json`, a local `package.json`, and commands for Hyperframes preview/render. Use `--render` when you want the MP4 immediately; omit it when you only want the editable Hyperframes project.
 
 By default, `--resolution fit` sizes the MP4 canvas to the Mermaid SVG aspect ratio. Use `--resolution landscape`, `--resolution portrait`, or `--resolution square` when you want a fixed video format.
 
