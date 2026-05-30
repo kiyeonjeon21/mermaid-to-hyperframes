@@ -7,6 +7,10 @@ Convert Mermaid flowchart `.mmd` files into Hyperframes projects with seekable G
 
 Unofficial HyperFrames community tool.
 
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/1975e473-d011-47eb-9c76-db792a380052" controls muted width="100%"></video>
+</p>
+
 ## Demo
 
 Each demo shows the source diagram next to the rendered motion graphic.

@@ -3,3 +3,4 @@ dist/
 .thumbnails/
 *.log
 .DS_Store
+demo/
