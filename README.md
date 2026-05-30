@@ -4,6 +4,16 @@ Convert Mermaid flowchart `.mmd` files into Hyperframes projects with seekable G
 
 Unofficial HyperFrames community tool.
 
+## Demo
+
+Each MP4 link opens a rendered motion graphic uploaded as a GitHub attachment.
+
+| Mermaid diagram | MP4 render |
+| --- | --- |
+| <img src="./docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="360"> | [Watch MP4](https://github.com/user-attachments/assets/790355c5-ce32-49a4-a7db-78770f83f960) |
+| <img src="./docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="360"> | [Watch MP4](https://github.com/user-attachments/assets/f7c56d56-fee2-4f49-bd22-6d8140ecf345) |
+| <img src="./docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="360"> | [Watch MP4](https://github.com/user-attachments/assets/1b3d0ca1-fe12-4e11-8a49-963771754881) |
+
 ## Quick Start
 
 Run directly with `npx`:
