@@ -1,5 +1,9 @@
 # Mermaid to Hyperframes
 
+[![npm version](https://img.shields.io/npm/v/mermaid-to-hyperframes.svg)](https://www.npmjs.com/package/mermaid-to-hyperframes)
+[![npm downloads](https://img.shields.io/npm/dm/mermaid-to-hyperframes.svg)](https://www.npmjs.com/package/mermaid-to-hyperframes)
+[![license](https://img.shields.io/npm/l/mermaid-to-hyperframes.svg)](LICENSE)
+
 Convert Mermaid flowchart `.mmd` files into Hyperframes projects with seekable GSAP motion.
 
 Unofficial HyperFrames community tool.
@@ -129,9 +133,15 @@ npm run fixtures:previews
 
 ## Release
 
+First publish:
+
 ```bash
+npm login
+npm whoami
 npm run release:check
 npm publish
 ```
+
+For later releases, bump the version with `npm version patch`, `npm version minor`, or `npm version major`, then push the commit and tag before publishing.
 
 See [`docs/RELEASE.md`](docs/RELEASE.md) for version and publish flow.

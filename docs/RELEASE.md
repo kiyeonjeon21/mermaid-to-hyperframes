@@ -6,11 +6,17 @@ This package is intended to be published as an unofficial HyperFrames community 
 
 ```bash
 npm login
+npm whoami
 npm run release:check
 npm publish
 ```
 
 `prepublishOnly` runs the same release check automatically.
+
+Before the first publish, `npm view mermaid-to-hyperframes version` should return `E404`.
+After publishing, the README npm version badge will update from the registry version automatically.
+
+If npm prompts for two-factor authentication, enter the one-time password in the prompt or pass it explicitly with `npm publish --otp <code>`.
 
 ## Version Flow
 
