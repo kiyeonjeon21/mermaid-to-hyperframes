@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest a new option, diagram type, rendering mode, or workflow.
+title: "Feature: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What workflow or limitation should this improve?
+      placeholder: I want to...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should the CLI or generated Hyperframes project do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Any workaround or alternative behavior you considered.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: Links, screenshots, Mermaid snippets, or motion references that clarify the request.

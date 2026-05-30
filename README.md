@@ -107,27 +107,22 @@ By default, `--resolution fit` sizes the MP4 canvas to the Mermaid SVG aspect ra
 
 For a clean diagram-only render, captions are off by default. Add `--captions on` if you want a bottom explainer caption. The camera is static by default and fits the full diagram into frame; add `--ken-burns on` for a zoom-in, pan, and zoom-out camera path across dense diagrams.
 
-## Example
-
-- Mermaid Markdown preview: [`examples/sample.md`](examples/sample.md)
-- Generated Hyperframes project: [`examples/sample-hyperframes/index.html`](examples/sample-hyperframes/index.html)
-- Rendered MP4: [`examples/sample-hyperframes/output.mp4`](examples/sample-hyperframes/output.mp4)
-
-Captions are off by default for a clean diagram-only render. Use `--captions on` for an explainer-style bottom caption, or `--captions off` / `--no-captions` to disable it explicitly. Ken Burns camera motion is also off by default; use `--ken-burns on` to enable it. The default resolution is `fit`; use `--resolution landscape` for a fixed 1920x1080 output.
-
 ## Current Scope
 
 - Supported: Mermaid `flowchart` and `graph`
 - Output: Hyperframes HTML composition
 - Main effect: nodes and edges reveal in graph order from a stable camera
 
-## Complexity Notes
+## Limitations
 
 This is not yet "any `.mmd` complexity, no caveats." v1 supports Mermaid `flowchart` / `graph` diagrams that Mermaid CLI can render into the standard flowchart SVG structure. Large diagrams render, but the result can become visually dense and the semantic reveal order is best-effort for advanced Mermaid syntax.
 
-Fixture coverage:
+## Development
+
+Run the local checks:
 
 ```bash
+npm install
 npm run check
 npm run check:fixtures
 ```
@@ -139,20 +134,3 @@ Human-reviewable fixture previews and MP4s live under [`test/fixtures/flowcharts
 ```bash
 npm run fixtures:previews
 ```
-
-## Release
-
-First publish with a granular npm token that has bypass 2FA enabled:
-
-```bash
-export NPM_TOKEN="npm_xxx"
-tmp_npmrc="$(mktemp)"
-printf '//registry.npmjs.org/:_authToken=${NPM_TOKEN}\n' > "$tmp_npmrc"
-NPM_CONFIG_USERCONFIG="$tmp_npmrc" npm publish
-rm "$tmp_npmrc"
-unset NPM_TOKEN
-```
-
-For CI releases, add the same token as a GitHub Actions secret named `NPM_TOKEN`, then run the `Release` workflow manually or push a version tag created by `npm version patch`, `npm version minor`, or `npm version major`.
-
-See [`docs/RELEASE.md`](docs/RELEASE.md) for version and publish flow.

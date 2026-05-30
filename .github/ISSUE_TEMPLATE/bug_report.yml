@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a crash, incorrect output, or CLI/runtime problem.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please include enough detail to reproduce it locally.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect instead?
+      placeholder: The generated MP4...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction
+      description: Commands, input file, and any generated output that helps reproduce the issue.
+      placeholder: |
+        1. Run `npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --render`
+        2. Open `./motion/output.mp4`
+        3. See...
+    validations:
+      required: true
+  - type: textarea
+    id: mermaid
+    attributes:
+      label: Mermaid input
+      description: Paste a minimal `.mmd` example when the issue depends on diagram content.
+      render: mermaid
+      placeholder: |
+        flowchart TD
+          A[Start] --> B[End]
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: mermaid-to-hyperframes 0.1.4
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: node --version
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Windows
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant CLI output, stack traces, or Hyperframes render errors.
+      render: shell

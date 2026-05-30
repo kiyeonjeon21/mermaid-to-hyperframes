@@ -1,0 +1,20 @@
+name: Question
+description: Ask about usage, setup, or expected behavior.
+title: "Question: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do?
+      placeholder: I want to convert...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Include commands, Mermaid snippets, package version, or generated output when relevant.
+      placeholder: |
+        npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --render

@@ -1,0 +1,65 @@
+name: Mermaid conversion case
+description: Request support or better motion for a specific Mermaid diagram.
+title: "Conversion: "
+labels: ["conversion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for Mermaid syntax that renders poorly, animates in the wrong order, or needs better visual handling.
+  - type: textarea
+    id: mermaid
+    attributes:
+      label: Mermaid input
+      description: Paste the smallest diagram that shows the problem.
+      render: mermaid
+      placeholder: |
+        flowchart TD
+          A[Start] --> B{Decision}
+          B -->|yes| C[Done]
+          B -->|no| D[Retry]
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Current output
+      description: What looks wrong in the generated Hyperframes project or MP4?
+      placeholder: Nodes overlap, edge labels are clipped, reveal order is confusing...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected output
+      description: Describe the visual or animation behavior you expected.
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --render
+    validations:
+      required: true
+  - type: dropdown
+    id: diagram_type
+    attributes:
+      label: Diagram type
+      options:
+        - flowchart / graph
+        - sequenceDiagram
+        - classDiagram
+        - stateDiagram
+        - erDiagram
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: artifacts
+    attributes:
+      label: Available artifacts
+      options:
+        - label: I can share the generated `motion-plan.json`
+        - label: I can share the generated `output.mp4`
+        - label: I can share screenshots of the expected result
