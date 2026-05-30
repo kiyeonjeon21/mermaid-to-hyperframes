@@ -13,7 +13,11 @@ const fixtures = [
   "basic.mmd",
   "branching-subgraphs.mmd",
   "chained-and-styled.mmd",
+  "edge-operators.mmd",
+  "fanout-and-joins.mmd",
+  "frontmatter-comments.mmd",
   "large-system.mmd",
+  "quoted-labels.mmd",
 ];
 
 await mkdir(outputRoot, { recursive: true });

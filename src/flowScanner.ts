@@ -82,15 +82,19 @@ function parseEdgesFromStatement(statement: string): FlowEdge[] {
   if (parts.length < 3) return [];
 
   const edges: FlowEdge[] = [];
-  let source = parseNodeRef(parts[0]);
-  if (!source) return [];
+  let sources = parseNodeRefs(parts[0]);
+  if (sources.length === 0) return [];
 
   for (let i = 1; i < parts.length - 1; i += 2) {
     const token = parts[i] ?? "";
-    const target = parseNodeRef(parts[i + 1] ?? "");
-    if (!target) break;
-    edges.push({ source, target, label: parseEdgeLabel(token) });
-    source = target;
+    const targets = parseNodeRefs(parts[i + 1] ?? "");
+    if (targets.length === 0) break;
+    for (const source of sources) {
+      for (const target of targets) {
+        edges.push({ source, target, label: parseEdgeLabel(token) });
+      }
+    }
+    sources = targets;
   }
   return edges;
 }
@@ -112,6 +116,47 @@ function parseNodeRef(raw: string): string | null {
   const withoutClass = compact.replace(/:::[A-Za-z0-9_-]+$/, "");
   const match = withoutClass.match(NODE_REF_RE);
   return match?.[1] ?? null;
+}
+
+function parseNodeRefs(raw: string): string[] {
+  return splitTopLevel(raw, "&")
+    .map((part) => parseNodeRef(part))
+    .filter((node): node is string => Boolean(node));
+}
+
+function splitTopLevel(value: string, delimiter: string): string[] {
+  const parts: string[] = [];
+  let start = 0;
+  let depth = 0;
+  let quote: string | null = null;
+
+  for (let index = 0; index < value.length; index += 1) {
+    const char = value[index];
+    if (quote) {
+      if (char === "\\") index += 1;
+      else if (char === quote) quote = null;
+      continue;
+    }
+    if (char === '"' || char === "'" || char === "`") {
+      quote = char;
+      continue;
+    }
+    if (char === "[" || char === "(" || char === "{" || char === "<") {
+      depth += 1;
+      continue;
+    }
+    if (char === "]" || char === ")" || char === "}" || char === ">") {
+      depth = Math.max(0, depth - 1);
+      continue;
+    }
+    if (char === delimiter && depth === 0) {
+      parts.push(value.slice(start, index));
+      start = index + 1;
+    }
+  }
+
+  parts.push(value.slice(start));
+  return parts.map((part) => part.trim()).filter(Boolean);
 }
 
 function parseEdgeLabel(token: string): string | undefined {

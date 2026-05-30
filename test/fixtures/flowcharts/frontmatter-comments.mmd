@@ -1,0 +1,8 @@
+---
+title: Build Guard
+---
+graph BT
+  %% Comments and semicolon-separated statements should not disturb ordering.
+  A["Build command"] --> B{"Tests pass?"}; B -->|yes| C["Create artifact"]; B -->|no| D["Show failure"]
+  D -- fix --> A
+  C --> E["Upload report"]

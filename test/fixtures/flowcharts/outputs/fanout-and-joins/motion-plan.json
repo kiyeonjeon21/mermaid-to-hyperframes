@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "preset": "cinematic-light",
+  "resolution": "fit",
+  "duration": 9.66,
+  "captions": false,
+  "kenBurns": false,
+  "stage": {
+    "width": 1270,
+    "height": 1632
+  },
+  "scene": {
+    "viewBox": {
+      "x": 0,
+      "y": 0,
+      "width": 501.890625,
+      "height": 644.265625
+    },
+    "nodeCount": 9,
+    "edgeCount": 10
+  },
+  "steps": [
+    {
+      "kind": "node",
+      "id": "A",
+      "selector": "#my-svg-flowchart-A-0",
+      "label": "Request",
+      "caption": "Request",
+      "at": 0.4,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-A-0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_A_B_0",
+      "selector": "#my-svg-L_A_B_0",
+      "label": "",
+      "caption": "Request -> Fan out",
+      "at": 0.74,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_A_B_0"
+    },
+    {
+      "kind": "node",
+      "id": "B",
+      "selector": "#my-svg-flowchart-B-1",
+      "label": "Fan out",
+      "caption": "Fan out",
+      "at": 1.22,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-B-1"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0",
+      "selector": "#my-svg-L_B_C_0",
+      "label": "",
+      "caption": "Fan out -> Cache",
+      "at": 1.56,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "node",
+      "id": "C",
+      "selector": "#my-svg-flowchart-C-3",
+      "label": "Cache",
+      "caption": "Cache",
+      "at": 2.04,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-C-3"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_D_0",
+      "selector": "#my-svg-L_B_D_0",
+      "label": "",
+      "caption": "Fan out -> Database",
+      "at": 2.38,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_D_0"
+    },
+    {
+      "kind": "node",
+      "id": "D",
+      "selector": "#my-svg-flowchart-D-4",
+      "label": "Database",
+      "caption": "Database",
+      "at": 2.86,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-D-4"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_E_0",
+      "selector": "#my-svg-L_B_E_0",
+      "label": "",
+      "caption": "Fan out -> Queue",
+      "at": 3.1999999999999997,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_E_0"
+    },
+    {
+      "kind": "node",
+      "id": "E",
+      "selector": "#my-svg-flowchart-E-5",
+      "label": "Queue",
+      "caption": "Queue",
+      "at": 3.6799999999999997,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-E-5"
+    },
+    {
+      "kind": "edge",
+      "id": "L_C_F_0",
+      "selector": "#my-svg-L_C_F_0",
+      "label": "",
+      "caption": "Cache -> Merge results",
+      "at": 4.02,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_C_F_0"
+    },
+    {
+      "kind": "node",
+      "id": "F",
+      "selector": "#my-svg-flowchart-F-8",
+      "label": "Merge results",
+      "caption": "Merge results",
+      "at": 4.5,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-F-8"
+    },
+    {
+      "kind": "edge",
+      "id": "L_D_F_0",
+      "selector": "#my-svg-L_D_F_0",
+      "label": "",
+      "caption": "Database -> Merge results",
+      "at": 4.84,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_D_F_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_E_G_0",
+      "selector": "#my-svg-L_E_G_0",
+      "label": "",
+      "caption": "Queue -> Async worker",
+      "at": 5.32,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_E_G_0"
+    },
+    {
+      "kind": "node",
+      "id": "G",
+      "selector": "#my-svg-flowchart-G-10",
+      "label": "Async worker",
+      "caption": "Async worker",
+      "at": 5.800000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-G-10"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_H_0",
+      "selector": "#my-svg-L_F_H_0",
+      "label": "",
+      "caption": "Merge results -> Render response",
+      "at": 6.140000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_F_H_0"
+    },
+    {
+      "kind": "node",
+      "id": "H",
+      "selector": "#my-svg-flowchart-H-13",
+      "label": "Render response",
+      "caption": "Render response",
+      "at": 6.620000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-H-13"
+    },
+    {
+      "kind": "edge",
+      "id": "L_G_H_0",
+      "selector": "#my-svg-L_G_H_0",
+      "label": "",
+      "caption": "Async worker -> Render response",
+      "at": 6.960000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_G_H_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_H_I_0",
+      "selector": "#my-svg-L_H_I_0",
+      "label": "",
+      "caption": "Render response -> Telemetry",
+      "at": 7.440000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_H_I_0"
+    },
+    {
+      "kind": "node",
+      "id": "I",
+      "selector": "#my-svg-flowchart-I-15",
+      "label": "Telemetry",
+      "caption": "Telemetry",
+      "at": 7.920000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-I-15"
+    }
+  ]
+}

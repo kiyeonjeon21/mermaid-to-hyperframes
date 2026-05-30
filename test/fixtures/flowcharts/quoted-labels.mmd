@@ -1,0 +1,7 @@
+flowchart TD
+  A["Request: /api/render"] --> B{"Has cached SVG?"}
+  B -->|cache hit| C["Reuse SVG"]
+  B -->|cache miss| D["Run mermaid-cli"]
+  D --> E["Extract viewBox + nodes"]
+  C --> F["Write output"]
+  E --> F

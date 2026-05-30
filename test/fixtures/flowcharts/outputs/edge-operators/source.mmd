@@ -1,0 +1,11 @@
+flowchart LR
+  A([Start]) --> B{Route}
+  B -- ok --> C[Normal arrow]
+  B -- retry --> D[Retry path]
+  C ==>|fast lane| E[Thick edge]
+  D -.-> F[Dotted edge]
+  E --o G[Circle marker]
+  F --x H[Cross marker]
+  G --> I[Join]
+  H --> I
+  I --> J([Done])

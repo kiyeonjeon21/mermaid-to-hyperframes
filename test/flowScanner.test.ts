@@ -24,3 +24,29 @@ test("scans chained flowchart edges", () => {
     { source: "B", target: "C", label: undefined },
   ]);
 });
+
+test("scans fanout and joins", () => {
+  const graph = scanFlowchart(`flowchart TD
+    A[Request] --> B{Fan out}
+    B --> C[Cache] & D[Database]
+    C & D --> E[Merge]
+    E --> F[Done]
+  `);
+
+  assert.deepEqual(graph.edges, [
+    { source: "A", target: "B", label: undefined },
+    { source: "B", target: "C", label: undefined },
+    { source: "B", target: "D", label: undefined },
+    { source: "C", target: "E", label: undefined },
+    { source: "D", target: "E", label: undefined },
+    { source: "E", target: "F", label: undefined },
+  ]);
+});
+
+test("does not split ampersands inside node labels", () => {
+  const graph = scanFlowchart(`flowchart LR
+    A[Build & test] --> B[Ship & notify]
+  `);
+
+  assert.deepEqual(graph.edges, [{ source: "A", target: "B", label: undefined }]);
+});

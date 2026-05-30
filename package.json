@@ -1,11 +1,21 @@
 {
   "name": "mermaid-to-hyperframes",
   "version": "0.1.0",
-  "private": true,
+  "description": "Convert Mermaid flowchart .mmd files into HyperFrames motion graphics and MP4-ready projects.",
+  "license": "MIT",
+  "author": "Kiyeon Jeon <kiyeon.jeon.21@gmail.com>",
   "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "bin": {
-    "mmd2hyperframes": "./dist/cli.js"
+    "mermaid-to-hyperframes": "dist/cli.js",
+    "mmd2hyperframes": "dist/cli.js"
   },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "dev": "tsx src/cli.ts",
@@ -13,7 +23,33 @@
     "test:fixtures": "tsx scripts/verify-fixtures.ts",
     "fixtures:previews": "tsx scripts/generate-fixture-previews.ts",
     "check:fixtures": "npm run build && npm run test:fixtures",
-    "check": "npm run build && npm test"
+    "check": "npm run build && npm test",
+    "version:check": "node scripts/check-release-ready.mjs",
+    "release:check": "npm run check && npm run check:fixtures && npm run version:check && npm pack --dry-run",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run release:check",
+    "preversion": "npm run check && npm run check:fixtures",
+    "postversion": "npm run version:check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiyeonjeon21/mermaid-to-hyperframes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kiyeonjeon21/mermaid-to-hyperframes/issues"
+  },
+  "homepage": "https://github.com/kiyeonjeon21/mermaid-to-hyperframes#readme",
+  "keywords": [
+    "mermaid",
+    "hyperframes",
+    "motion-graphics",
+    "video",
+    "mp4",
+    "flowchart",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "dependencies": {
     "@mermaid-js/mermaid-cli": "11.15.0",

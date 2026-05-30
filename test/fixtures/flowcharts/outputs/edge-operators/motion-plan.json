@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "preset": "cinematic-light",
+  "resolution": "fit",
+  "duration": 10,
+  "captions": false,
+  "kenBurns": false,
+  "stage": {
+    "width": 2160,
+    "height": 540
+  },
+  "scene": {
+    "viewBox": {
+      "x": -0.0000019073486328125,
+      "y": 0,
+      "width": 1175.2724609375,
+      "height": 174
+    },
+    "nodeCount": 10,
+    "edgeCount": 10
+  },
+  "steps": [
+    {
+      "kind": "node",
+      "id": "A",
+      "selector": "#my-svg-flowchart-A-0",
+      "label": "Start",
+      "caption": "Start",
+      "at": 0.4,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-A-0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_A_B_0",
+      "selector": "#my-svg-L_A_B_0",
+      "label": "",
+      "caption": "Start -> Route",
+      "at": 0.74,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_A_B_0"
+    },
+    {
+      "kind": "node",
+      "id": "B",
+      "selector": "#my-svg-flowchart-B-1",
+      "label": "Route",
+      "caption": "Route",
+      "at": 1.22,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-B-1"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0",
+      "selector": "#my-svg-L_B_C_0",
+      "label": "ok",
+      "caption": "Route -> ok -> Normal arrow",
+      "at": 1.56,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_C_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_B_C_0\"]",
+      "label": "ok",
+      "caption": "Route -> ok -> Normal arrow",
+      "at": 1.86,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_B_C_0"
+    },
+    {
+      "kind": "node",
+      "id": "C",
+      "selector": "#my-svg-flowchart-C-3",
+      "label": "Normal arrow",
+      "caption": "Normal arrow",
+      "at": 2.04,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-C-3"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_D_0",
+      "selector": "#my-svg-L_B_D_0",
+      "label": "retry",
+      "caption": "Route -> retry -> Retry path",
+      "at": 2.38,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_B_D_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_B_D_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_B_D_0\"]",
+      "label": "retry",
+      "caption": "Route -> retry -> Retry path",
+      "at": 2.6799999999999997,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_B_D_0"
+    },
+    {
+      "kind": "node",
+      "id": "D",
+      "selector": "#my-svg-flowchart-D-5",
+      "label": "Retry path",
+      "caption": "Retry path",
+      "at": 2.86,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-D-5"
+    },
+    {
+      "kind": "edge",
+      "id": "L_C_E_0",
+      "selector": "#my-svg-L_C_E_0",
+      "label": "fast lane",
+      "caption": "Normal arrow -> fast lane -> Thick edge",
+      "at": 3.1999999999999997,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_C_E_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_C_E_0:label",
+      "selector": ".edgeLabels .label[data-id=\"L_C_E_0\"]",
+      "label": "fast lane",
+      "caption": "Normal arrow -> fast lane -> Thick edge",
+      "at": 3.4999999999999996,
+      "duration": 0.24,
+      "focusSelector": "#my-svg-L_C_E_0"
+    },
+    {
+      "kind": "node",
+      "id": "E",
+      "selector": "#my-svg-flowchart-E-7",
+      "label": "Thick edge",
+      "caption": "Thick edge",
+      "at": 3.6799999999999997,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-E-7"
+    },
+    {
+      "kind": "edge",
+      "id": "L_D_F_0",
+      "selector": "#my-svg-L_D_F_0",
+      "label": "",
+      "caption": "Retry path -> Dotted edge",
+      "at": 4.02,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_D_F_0"
+    },
+    {
+      "kind": "node",
+      "id": "F",
+      "selector": "#my-svg-flowchart-F-9",
+      "label": "Dotted edge",
+      "caption": "Dotted edge",
+      "at": 4.5,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-F-9"
+    },
+    {
+      "kind": "edge",
+      "id": "L_E_G_0",
+      "selector": "#my-svg-L_E_G_0",
+      "label": "",
+      "caption": "Thick edge -> Circle marker",
+      "at": 4.84,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_E_G_0"
+    },
+    {
+      "kind": "node",
+      "id": "G",
+      "selector": "#my-svg-flowchart-G-11",
+      "label": "Circle marker",
+      "caption": "Circle marker",
+      "at": 5.32,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-G-11"
+    },
+    {
+      "kind": "edge",
+      "id": "L_F_H_0",
+      "selector": "#my-svg-L_F_H_0",
+      "label": "",
+      "caption": "Dotted edge -> Cross marker",
+      "at": 5.66,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_F_H_0"
+    },
+    {
+      "kind": "node",
+      "id": "H",
+      "selector": "#my-svg-flowchart-H-13",
+      "label": "Cross marker",
+      "caption": "Cross marker",
+      "at": 6.140000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-H-13"
+    },
+    {
+      "kind": "edge",
+      "id": "L_G_I_0",
+      "selector": "#my-svg-L_G_I_0",
+      "label": "",
+      "caption": "Circle marker -> Join",
+      "at": 6.48,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_G_I_0"
+    },
+    {
+      "kind": "node",
+      "id": "I",
+      "selector": "#my-svg-flowchart-I-15",
+      "label": "Join",
+      "caption": "Join",
+      "at": 6.960000000000001,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-I-15"
+    },
+    {
+      "kind": "edge",
+      "id": "L_H_I_0",
+      "selector": "#my-svg-L_H_I_0",
+      "label": "",
+      "caption": "Cross marker -> Join",
+      "at": 7.300000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_H_I_0"
+    },
+    {
+      "kind": "edge",
+      "id": "L_I_J_0",
+      "selector": "#my-svg-L_I_J_0",
+      "label": "",
+      "caption": "Join -> Done",
+      "at": 7.780000000000001,
+      "duration": 0.52,
+      "focusSelector": "#my-svg-L_I_J_0"
+    },
+    {
+      "kind": "node",
+      "id": "J",
+      "selector": "#my-svg-flowchart-J-19",
+      "label": "Done",
+      "caption": "Done",
+      "at": 8.260000000000002,
+      "duration": 0.42,
+      "focusSelector": "#my-svg-flowchart-J-19"
+    }
+  ]
+}

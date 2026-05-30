@@ -2,6 +2,25 @@
 
 Convert Mermaid flowchart `.mmd` files into Hyperframes projects with seekable GSAP motion.
 
+Unofficial HyperFrames community tool.
+
+## Quick Start
+
+Run directly with `npx`:
+
+```bash
+npx mermaid-to-hyperframes ./diagram.mmd --out ./motion --render
+```
+
+Preview the generated project:
+
+```bash
+cd ./motion
+npx hyperframes preview
+```
+
+Local development:
+
 ```bash
 npm install
 npm run build
@@ -46,3 +65,12 @@ Human-reviewable fixture previews and MP4s live under [`test/fixtures/flowcharts
 ```bash
 npm run fixtures:previews
 ```
+
+## Release
+
+```bash
+npm run release:check
+npm publish
+```
+
+See [`docs/RELEASE.md`](docs/RELEASE.md) for version and publish flow.

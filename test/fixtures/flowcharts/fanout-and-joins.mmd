@@ -1,0 +1,7 @@
+flowchart TD
+  A[Request] --> B{Fan out}
+  B --> C[Cache] & D[Database] & E[Queue]
+  C & D --> F[Merge results]
+  E --> G[Async worker]
+  F & G --> H[Render response]
+  H --> I[Telemetry]
