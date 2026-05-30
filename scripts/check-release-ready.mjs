@@ -17,6 +17,7 @@ const readHookInput = async () => {
 };
 
 const isHookMode = process.argv.includes("--codex-hook");
+const requireNewVersion = process.argv.includes("--require-new-version");
 const hookInput = isHookMode ? await readHookInput() : {};
 const root = findGitRoot();
 const pkg = JSON.parse(readFileSync(`${root}/package.json`, "utf8"));
@@ -54,8 +55,10 @@ if (!/^\d+\.\d+\.\d+(?:-[0-9A-Za-z-.]+)?$/.test(pkg.version)) {
 const published = npmViewVersion(pkg.name);
 if (published.status === "found") {
   const comparison = compareSemver(pkg.version, published.version);
-  if (comparison <= 0) {
+  if (requireNewVersion && comparison <= 0) {
     problems.push(`local version ${pkg.version} must be greater than published ${published.version}`);
+  } else if (comparison <= 0) {
+    warnings.push(`local version ${pkg.version} is already published as ${published.version}`);
   }
 } else if (published.status === "offline") {
   warnings.push(`could not check npm registry: ${published.message}`);

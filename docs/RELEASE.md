@@ -58,6 +58,8 @@ Pushing the tag runs the `Release` workflow. The workflow checks that the tag ma
 
 The `preversion` script runs the test suite and fixture verification before version bumps. The `postversion` script checks package metadata and compares the local version against the currently published npm version when available.
 
+`npm run version:check` validates package metadata and may warn when the current version is already published. `npm run publish:check` is stricter and fails unless the local version is greater than the published version; `release:check` uses the stricter publish check.
+
 ## Notes
 
 - `dist/` is built during `prepack` and is included in the npm tarball.

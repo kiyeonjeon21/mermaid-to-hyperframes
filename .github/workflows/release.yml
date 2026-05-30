@@ -34,9 +34,6 @@ jobs:
             exit 1
           fi
 
-      - name: Release check
-        run: npm run release:check
-
       - name: Check published version
         id: published
         run: |
@@ -48,6 +45,10 @@ jobs:
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Release check
+        if: steps.published.outputs.skip != 'true'
+        run: npm run release:check
 
       - name: Publish
         if: steps.published.outputs.skip != 'true'
