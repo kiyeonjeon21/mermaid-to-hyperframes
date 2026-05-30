@@ -1,6 +1,6 @@
 {
   "name": "mermaid-to-hyperframes",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Convert Mermaid flowchart .mmd files into HyperFrames motion graphics and MP4-ready projects.",
   "license": "MIT",
   "author": "Kiyeon Jeon <kiyeon.jeon.21@gmail.com>",
