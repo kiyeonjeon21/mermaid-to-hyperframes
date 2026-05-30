@@ -27,7 +27,7 @@ Each demo shows the source diagram next to the rendered motion graphic.
       <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4" controls muted width="72%"></video><br />
+      <video src="https://github.com/user-attachments/assets/790355c5-ce32-49a4-a7db-78770f83f960" controls muted width="72%"></video><br />
       <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
@@ -46,7 +46,7 @@ Each demo shows the source diagram next to the rendered motion graphic.
       <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4" controls muted width="80%"></video><br />
+      <video src="https://github.com/user-attachments/assets/f7c56d56-fee2-4f49-bd22-6d8140ecf345" controls muted width="80%"></video><br />
       <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
@@ -65,7 +65,7 @@ Each demo shows the source diagram next to the rendered motion graphic.
       <img src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4" controls muted width="100%"></video><br />
+      <video src="https://github.com/user-attachments/assets/1b3d0ca1-fe12-4e11-8a49-963771754881" controls muted width="100%"></video><br />
       <a href="https://cdn.jsdelivr.net/npm/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
