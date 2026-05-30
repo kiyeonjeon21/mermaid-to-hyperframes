@@ -20,6 +20,15 @@ After publishing, the README npm version badge will update from the registry ver
 
 Use a granular access token with bypass 2FA enabled. Do not commit the token or paste it into issue comments, logs, or chat.
 
+For the first publish, the package does not exist yet, so a package-specific token cannot target it. Create the token with:
+
+- Bypass two-factor authentication: enabled
+- Packages and scopes permission: Read and write
+- Package selection: All Packages
+- IP restrictions: none, unless the CI runner IP range is explicitly allowed
+
+After the first publish succeeds, you can rotate the token and scope the replacement token down to `mermaid-to-hyperframes`.
+
 ## CI Publishing
 
 Add the token as a GitHub Actions repository secret:
