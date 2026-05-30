@@ -1,8 +1,7 @@
 # Mermaid to Hyperframes
 
 [![npm version](https://img.shields.io/npm/v/mermaid-to-hyperframes.svg)](https://www.npmjs.com/package/mermaid-to-hyperframes)
-[![npm downloads](https://img.shields.io/npm/dm/mermaid-to-hyperframes.svg)](https://www.npmjs.com/package/mermaid-to-hyperframes)
-[![license](https://img.shields.io/npm/l/mermaid-to-hyperframes.svg)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Convert Mermaid flowchart `.mmd` files into Hyperframes projects with seekable GSAP motion.
 
@@ -15,14 +14,6 @@ Each demo shows the source diagram next to the rendered motion graphic.
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
-    </td>
-    <td width="50%" align="center" valign="top">
-      <video src="https://github.com/user-attachments/assets/790355c5-ce32-49a4-a7db-78770f83f960" controls muted width="72%"></video>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
       <strong>Large system</strong><br />
       <sub>A dense workflow diagram fit to the output canvas.</sub>
     </td>
@@ -33,10 +24,11 @@ Each demo shows the source diagram next to the rendered motion graphic.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
+      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.svg" alt="Large Mermaid flowchart" width="72%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://github.com/user-attachments/assets/f7c56d56-fee2-4f49-bd22-6d8140ecf345" controls muted width="80%"></video>
+      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4" controls muted width="72%"></video><br />
+      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/large-system.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
   <tr>
@@ -51,10 +43,11 @@ Each demo shows the source diagram next to the rendered motion graphic.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="./docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
+      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.svg" alt="Fan-out and join Mermaid flowchart" width="80%">
     </td>
     <td width="50%" align="center" valign="top">
-      <video src="https://github.com/user-attachments/assets/1b3d0ca1-fe12-4e11-8a49-963771754881" controls muted width="100%"></video>
+      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4" controls muted width="80%"></video><br />
+      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/fanout-and-joins.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
   <tr>
@@ -65,6 +58,15 @@ Each demo shows the source diagram next to the rendered motion graphic.
     <td width="50%" align="center" valign="top">
       <strong>Motion render</strong><br />
       <sub>Edge styles and labels remain visible while the sequence animates.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.svg" alt="Mermaid flowchart with varied edge operators" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <video src="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4" controls muted width="100%"></video><br />
+      <a href="https://unpkg.com/mermaid-to-hyperframes@latest/docs/assets/edge-operators.mp4"><sub>Open MP4</sub></a>
     </td>
   </tr>
 </table>
