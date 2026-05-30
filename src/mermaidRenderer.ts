@@ -12,6 +12,7 @@ export async function renderMermaidSvg(source: string): Promise<string> {
   const inputPath = path.join(tmpDir, "input.mmd");
   const outputPath = path.join(tmpDir, "output.svg");
   const configPath = path.join(tmpDir, "mermaid-config.json");
+  const puppeteerConfigPath = path.join(tmpDir, "puppeteer-config.json");
 
   try {
     await writeFile(inputPath, source, "utf8");
@@ -26,7 +27,7 @@ export async function renderMermaidSvg(source: string): Promise<string> {
     );
     const packageEntry = require.resolve("@mermaid-js/mermaid-cli");
     const cliPath = path.join(path.dirname(packageEntry), "cli.js");
-    await run(process.execPath, [
+    const args = [
       cliPath,
       "--input",
       inputPath,
@@ -36,7 +37,20 @@ export async function renderMermaidSvg(source: string): Promise<string> {
       "transparent",
       "--configFile",
       configPath,
-    ]);
+    ];
+
+    if (needsNoSandboxChromium()) {
+      await writeFile(
+        puppeteerConfigPath,
+        JSON.stringify({
+          args: ["--no-sandbox", "--disable-setuid-sandbox"],
+        }),
+        "utf8",
+      );
+      args.push("--puppeteerConfigFile", puppeteerConfigPath);
+    }
+
+    await run(process.execPath, args);
     return await readFile(outputPath, "utf8");
   } catch (error) {
     if (error instanceof UserFacingError) throw error;
@@ -47,6 +61,10 @@ export async function renderMermaidSvg(source: string): Promise<string> {
   } finally {
     await rm(tmpDir, { recursive: true, force: true });
   }
+}
+
+function needsNoSandboxChromium(): boolean {
+  return process.env.CI === "true" || process.env.MMD2HF_CHROMIUM_NO_SANDBOX === "true";
 }
 
 async function run(command: string, args: string[]): Promise<void> {
