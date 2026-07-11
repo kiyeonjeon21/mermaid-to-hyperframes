@@ -54,7 +54,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@mermaid-js/mermaid-cli": "11.15.0",
+    "@mermaid-js/mermaid-cli": "11.16.0",
     "linkedom": "^0.18.12"
   },
   "devDependencies": {
